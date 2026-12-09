@@ -4,7 +4,7 @@
 * [System Overview & STRIDE-scope](docs/system_overview.md)
 * [Assumptions, Evidence & Unknowns Log (A/E/U)](docs/aeu_log.md)
 * [AI-use Log](docs/ai_usage.md)
-![Systemdiagram MediNova](docs/systemdiagram.png.jpeg)
+![Systemdiagram MediNova](docs/systemdiagram.png.jpeg).
 
 ## Kort status (Vecka 2 · Boiler Room)
 * **Kritiska flöden:** *Patient login* och *View laboratory results* med trust boundaries `TB-01`–`TB-03`.
